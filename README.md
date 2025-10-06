@@ -1,5 +1,10 @@
 # Amazon-Sales-Analysis
 
+![image alt](https://github.com/prajaktathopte08/Amazon-Sales-Analysis/blob/6c88cc19c44516770a022392314d76a0918838fe/Amazon%20dashboard.jpg)
+
+
+
+
 📊✨ **Amazon Sales Analysis – Power BI Dashboard Project** ✨📊
 
 I recently built an **Amazon Sales Analysis Dashboard** using **Power BI** to analyze global sales trends, product performance, and customer profitability. This project showcases how data visualization can help businesses identify strengths, weaknesses, and opportunities for growth.
